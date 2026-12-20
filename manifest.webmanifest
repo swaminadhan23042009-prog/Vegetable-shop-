@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "FreshCart Vegetable Billing",
+  "short_name": "FreshCart",
+  "description": "Simple vegetable shop billing and sales tracker",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f4f8f4",
+  "theme_color": "#176b3a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
